@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Why It's News — "WHY!?" logo in channel colors (approved by the channel owner, 2026-11-29). -->
+  <defs><clipPath id="r"><rect width="200" height="200" rx="28"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="200" height="200" fill="#0b2a5b"/>
+    <rect x="0" y="152" width="200" height="48" fill="#c8102e"/>
+    <rect x="0" y="148" width="200" height="4" fill="#ffffff"/>
+  </g>
+  <text x="100" y="118" font-family="'Arial Black', Arial, sans-serif" font-size="50" font-weight="900" text-anchor="middle" textLength="164" lengthAdjust="spacingAndGlyphs"><tspan fill="#ffffff">WHY</tspan><tspan fill="#ff3b4f">!?</tspan></text>
+  <text x="100" y="184" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="3">IT'S NEWS</text>
+</svg>
